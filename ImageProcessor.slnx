@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="ImageProcessor.ConsoleApp/ImageProcessor.ConsoleApp.csproj" />
+  <Project Path="ImageProcessor.Library/ImageProcessor.Library.csproj" />
+  <Project Path="ImageProcessor.Tests/ImageProcessor.Tests.csproj" />
+</Solution>
